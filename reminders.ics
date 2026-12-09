@@ -11,7 +11,7 @@ DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Weekly planning (15 minutes)
 DESCRIPTION:Open next week's page in Plan and Simple. Write your prioritie
- s\, meals and errands.
+ s and notes.
 TRANSP:TRANSPARENT
 RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=52
 BEGIN:VALARM
@@ -26,8 +26,8 @@ DTSTAMP:20261209T120000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Monthly reset
-DESCRIPTION:Open your Plan and Simple month page. Fill in dates to remembe
- r and pick your top 3.
+DESCRIPTION:Open this month's first week in Plan and Simple and set your p
+ riorities.
 TRANSP:TRANSPARENT
 RRULE:FREQ=MONTHLY;BYMONTHDAY=1;COUNT=12
 BEGIN:VALARM
